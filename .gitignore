@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Data
+data/**/*.csv
+!data/processed/.gitkeep
+
+# Env
+.env
+
+# OS
+.DS_Store
+Thumbs.db
