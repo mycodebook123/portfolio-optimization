@@ -137,6 +137,15 @@ ax.set_ylabel("Price (USD)")
 ax.legend()
 plt.show()""")
 
+md("## Save the trained model for use in Task 3")
+
+code("""model.save("../data/processed/lstm_tsla_model.keras")
+print("Model saved to data/processed/lstm_tsla_model.keras")
+
+import joblib
+joblib.dump(scaler, "../data/processed/lstm_scaler.pkl")
+print("Scaler saved to data/processed/lstm_scaler.pkl")""")
+
 md("## Save results and model comparison table")
 
 code("""lstm_results = {
