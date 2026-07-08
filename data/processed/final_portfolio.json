@@ -1,0 +1,10 @@
+{
+  "weights": {
+    "TSLA": 0.0,
+    "BND": 0.54674,
+    "SPY": 0.45326
+  },
+  "expected_annual_return": 0.07632567754549625,
+  "annual_volatility": 0.08823474483736043,
+  "sharpe_ratio": 0.8650297304784449
+}
