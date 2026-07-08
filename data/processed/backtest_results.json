@@ -1,0 +1,16 @@
+{
+  "strategy": {
+    "total_return": 0.11640228423472632,
+    "annualized_return": 0.11788433301842582,
+    "annualized_volatility": 0.06605549333370297,
+    "sharpe_ratio": 1.7846257301098474,
+    "max_drawdown": -0.049133451262530714
+  },
+  "benchmark": {
+    "total_return": 0.14206904331839287,
+    "annualized_return": 0.14389838929748877,
+    "annualized_volatility": 0.0812005749913546,
+    "sharpe_ratio": 1.7721351026493297,
+    "max_drawdown": -0.05817563002883049
+  }
+}
